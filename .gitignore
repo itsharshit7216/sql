@@ -1,0 +1,14 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local temporary databases & exports
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.csv
+*.tmp
